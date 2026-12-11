@@ -1,0 +1,11 @@
+jenis,kode,label_en,label_id,urutan
+education,200,Graduated from high school,SMA/SMK,1
+education,350,Completed vocational course,Kursus/Vokasi,2
+education,450,Completed associate's degree,D3,3
+education,550,Bachelor's degree graduate,S1,4
+education,650,Master's degree graduate,S2,5
+experience,100,Internship or ojt,Magang/OJT,1
+experience,200,"Entry level or junior, apprentice",Entry/Junior,2
+experience,300,Associate or supervisor,Associate/Supervisor,3
+experience,400,Mid senior level or manager,Mid-Senior/Manager,4
+experience,500,Director or executive,Direktur/Eksekutif,5

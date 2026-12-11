@@ -1,0 +1,9 @@
+{
+  "p_at_5": 0.696,
+  "metode": "TF-IDF unigram",
+  "baseline_acak": 0.1614,
+  "n_kueri": 200,
+  "p_at_5_tuning": 0.672,
+  "p_at_5_tanpa_bidang_kecil": 0.703,
+  "p_at_5_it": 0.8846
+}

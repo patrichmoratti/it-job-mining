@@ -1,0 +1,38 @@
+# Python 3.14. Versi dikunci (==) ke versi yang dipakai menjalankan notebook, tes, dan dashboard.
+# Penting: model di models/*.joblib di-pickle dengan scikit-learn 1.9.1; versi lain bisa gagal memuat model
+# atau memberi hasil berbeda. Bila mengganti versi, jalankan ulang `python scripts/run_notebooks.py`.
+
+# Crawling
+requests==2.34.2
+beautifulsoup4==4.15.0
+
+# Data
+pandas==3.1.1
+numpy==2.5.5
+pyarrow==26.0.1
+tabulate==0.10.0
+
+# Teks (Indonesia + Inggris). Stopword dari Sastrawi + scikit-learn, tanpa unduhan tambahan.
+Sastrawi==1.0.1
+
+# Modeling
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+mlxtend==0.25.0
+scipy==1.18.1
+
+# Visualisasi (notebook: matplotlib/seaborn; dashboard: altair)
+matplotlib==3.11.2
+seaborn==0.13.2
+altair==6.3.0
+
+# Simpan model dan dashboard
+joblib==1.6.0
+streamlit==1.67.0
+
+# Notebook, tes, dan eksekusi otomatis
+jupyter==1.1.1
+ipykernel==7.4.0
+nbformat==5.11.1
+nbclient==0.11.0
+pytest==9.2.0

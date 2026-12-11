@@ -1,0 +1,23 @@
+{
+  "sub_terjawab": [
+    "BQ4-A",
+    "BQ4-B",
+    "BQ4-C",
+    "BQ4-D",
+    "BQ4-E"
+  ],
+  "n_lowongan": 2182,
+  "n_it": 202,
+  "persen_it": 9.2576,
+  "n_teks_unik": 1125,
+  "persen_it_teks_unik": 17.9556,
+  "persen_ruangguru": 58.0202,
+  "kota_teratas": "DKI Jakarta",
+  "persen_kota_teratas": 28.7809,
+  "persen_fresh_semua": 35.0596,
+  "persen_fresh_it": 12.8713,
+  "bidang_paling_fresh": "Education and Training",
+  "persen_non_onsite_it": 13.8614,
+  "median_kata_it": 190.5,
+  "median_kata_non_it": 146.0
+}

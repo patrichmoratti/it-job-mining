@@ -1,0 +1,32 @@
+{
+  "f1_it_test": 0.9067,
+  "f1_it_baseline": 0.0,
+  "precision_it": 0.9714,
+  "recall_it": 0.85,
+  "pr_auc": 0.9882,
+  "f1_macro": 0.9404,
+  "accuracy": 0.9595,
+  "accuracy_baseline": 0.7688,
+  "confusion": [
+    [
+      132,
+      1
+    ],
+    [
+      6,
+      34
+    ]
+  ],
+  "model": "Linear SVM",
+  "imbalance": "none",
+  "k": 3000,
+  "teks": "text_clean",
+  "stem": false,
+  "threshold": 0.613,
+  "f1_it_cv": 0.9336,
+  "f1_it_cv_grup_perusahaan": 0.9195,
+  "f1_bocor": 0.9738,
+  "f1_benar": 0.9062,
+  "n_latih": 688,
+  "n_uji": 173
+}

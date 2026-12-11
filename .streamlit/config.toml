@@ -1,0 +1,49 @@
+# Tema dashboard "Peta Kerja IT" (lihat app/ui.py untuk token lengkap).
+[server]
+enableStaticServing = true
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#3D5AF1"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F5FB"
+textColor = "#0B1220"
+linkColor = "#2B43CF"
+borderColor = "#E4E7EC"
+showWidgetBorder = true
+baseRadius = "10px"
+buttonRadius = "10px"
+font = "DM Sans, Segoe UI, sans-serif"
+headingFont = "Plus Jakarta Sans, DM Sans, Segoe UI, sans-serif"
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+dataframeHeaderBackgroundColor = "#F3F5FB"
+chartCategoricalColors = ["#3D5AF1", "#0D9488", "#D9480F", "#7E8BC9"]
+
+[[theme.fontFaces]]
+family = "DM Sans"
+url = "app/static/fonts/dm-sans-latin.woff2"
+weight = "100 1000"
+
+[[theme.fontFaces]]
+family = "DM Sans"
+url = "app/static/fonts/dm-sans-latin-ext.woff2"
+weight = "100 1000"
+unicodeRange = "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C4, U+2C60-2C7F, U+A720-A7FF"
+
+[[theme.fontFaces]]
+family = "Plus Jakarta Sans"
+url = "app/static/fonts/plus-jakarta-sans-latin.woff2"
+weight = "200 800"
+
+[[theme.fontFaces]]
+family = "Plus Jakarta Sans"
+url = "app/static/fonts/plus-jakarta-sans-latin-ext.woff2"
+weight = "200 800"
+unicodeRange = "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C4, U+2C60-2C7F, U+A720-A7FF"

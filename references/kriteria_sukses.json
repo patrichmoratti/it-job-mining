@@ -1,0 +1,36 @@
+{
+  "dikunci_pada": "2026-11-30",
+  "BQ1": {
+    "metrik": "f1_it_test",
+    "operator": ">=",
+    "nilai": 0.8,
+    "tambahan": "lebih baik dari baseline DummyClassifier"
+  },
+  "BQ2": {
+    "min_share": 0.05,
+    "min_skill_pembeda": 3,
+    "min_ari": 0.7
+  },
+  "BQ3": {
+    "min_rules": 10,
+    "min_lift": 1.5,
+    "min_confidence": 0.5
+  },
+  "BQ4": {
+    "grafik_per_sub": 1,
+    "insight_per_sub": 1,
+    "sub": [
+      "BQ4-A",
+      "BQ4-B",
+      "BQ4-C",
+      "BQ4-D",
+      "BQ4-E"
+    ]
+  },
+  "BQ5": {
+    "metrik": "precision_at_5",
+    "operator": ">=",
+    "nilai": 0.7,
+    "n_kueri": 200
+  }
+}

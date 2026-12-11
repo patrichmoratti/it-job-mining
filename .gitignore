@@ -1,0 +1,33 @@
+# Environment
+.venv/
+venv/
+.env
+
+# Rahasia Streamlit (diisi lewat pengaturan Secrets di Streamlit Community Cloud, bukan di repo)
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data: raw, interim, processed, dan model ikut di-commit agar seluruh alur
+# (crawling, notebook, dashboard) bisa dijalankan ulang dari clone.
+# Folder interim hanya menyimpan gabungan saat data freeze.
+data/interim/*
+!data/interim/jobs_merged.parquet
+!data/**/.gitkeep
+
+# Alat bantu desain lokal
+.impeccable/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Cache tes
+.pytest_cache/

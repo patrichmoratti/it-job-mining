@@ -1,0 +1,46 @@
+{
+  "k": 3,
+  "representasi": "profil skill teknis",
+  "min_share": 0.2864,
+  "ari": 0.6976,
+  "ari_independen": 0.6976,
+  "ari_seed_kriteria": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "ari_pemilihan_k": 0.7851,
+  "ari_semua_skill_k3": 0.4398,
+  "silhouette": 0.0752,
+  "n_klaster_bernama": 3,
+  "skill_pembeda_min": 5,
+  "nama_peran": [
+    "Analis Bisnis, QA & Manajemen Proyek",
+    "Software Developer",
+    "Infrastruktur, Jaringan & Keamanan"
+  ],
+  "ukuran": [
+    70,
+    72,
+    57
+  ],
+  "ari_ward": 0.4974,
+  "n_lowongan": 199
+}

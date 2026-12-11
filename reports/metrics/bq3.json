@@ -1,0 +1,12 @@
+{
+  "n_rules_all": 53,
+  "n_rules_it": 227,
+  "min_support_all": 0.05,
+  "min_support_it": 0.05,
+  "min_confidence": 0.5,
+  "lift_max_all": 4.5592,
+  "lift_max_it": 18.0909,
+  "n_rules_lolos_kriteria": 53,
+  "top_rule_it": "Lowongan yang meminta css juga meminta html pada 100% kasus, 18,1 kali lebih sering dibanding rata-rata lowongan (support 5,5%).",
+  "top_rule_all": "Lowongan yang meminta komunikasi, negosiasi dan sales juga meminta orientasi target pada 60% kasus, 4,6 kali lebih sering dibanding rata-rata lowongan (support 5,0%)."
+}

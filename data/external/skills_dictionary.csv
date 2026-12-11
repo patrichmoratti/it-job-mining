@@ -1,0 +1,165 @@
+skill,alias,kategori
+python,python,bahasa_pemrograman
+java,java,bahasa_pemrograman
+javascript,javascript|js|ecmascript,bahasa_pemrograman
+typescript,typescript,bahasa_pemrograman
+php,php,bahasa_pemrograman
+go,golang|go language|bahasa go,bahasa_pemrograman
+c++,c++|cplusplus,bahasa_pemrograman
+c#,c#|csharp,bahasa_pemrograman
+kotlin,kotlin,bahasa_pemrograman
+swift,swift,bahasa_pemrograman
+dart,dart,bahasa_pemrograman
+ruby,ruby|ruby on rails,bahasa_pemrograman
+r,bahasa r|r programming|rstudio|r studio,bahasa_pemrograman
+scala,scala,bahasa_pemrograman
+rust,rust,bahasa_pemrograman
+sql,sql|mysql|postgresql|postgres|sql server|mssql|t-sql|pl/sql|plsql|mariadb|sqlite,database
+vba,vba|visual basic|excel macro|macro excel,bahasa_pemrograman
+shell scripting,bash|shell script|shell scripting|powershell,bahasa_pemrograman
+html,html|html5,bahasa_pemrograman
+css,css|css3|sass|scss,bahasa_pemrograman
+laravel,laravel,framework
+codeigniter,codeigniter,framework
+react,react|reactjs|react.js,framework
+vue,vue|vuejs|vue.js,framework
+angular,angular|angularjs,framework
+node.js,node.js|nodejs|node js,framework
+next.js,next.js|nextjs,framework
+express,express.js|expressjs,framework
+django,django,framework
+flask,flask,framework
+fastapi,fastapi,framework
+spring,spring boot|springboot|spring framework,framework
+.net,.net|dotnet|asp.net|aspnet|.net core,framework
+tailwind,tailwind|tailwindcss,framework
+bootstrap,bootstrap,framework
+jquery,jquery,framework
+api,rest api|restful api|restful|api development|api integration|web service|web services|integrasi api,framework
+graphql,graphql,framework
+microservices,microservice|microservices,framework
+mongodb,mongodb|mongo db|mongo,database
+redis,redis,database
+oracle,oracle database|oracle db|oracle,database
+nosql,nosql,database
+elasticsearch,elasticsearch|elastic search,database
+database,database|basis data|dbms|database management,database
+aws,aws|amazon web services,cloud_devops
+gcp,gcp|google cloud|google cloud platform,cloud_devops
+azure,azure|microsoft azure,cloud_devops
+docker,docker,cloud_devops
+kubernetes,kubernetes|k8s,cloud_devops
+ci/cd,ci/cd|ci cd|continuous integration|continuous deployment|jenkins|github actions|gitlab ci,cloud_devops
+linux,linux|ubuntu|centos|unix|red hat,cloud_devops
+terraform,terraform|ansible|infrastructure as code,cloud_devops
+devops,devops,cloud_devops
+cloud computing,cloud computing|cloud infrastructure|cloud platform|cloud services,cloud_devops
+machine learning,machine learning|ml,data_science
+deep learning,deep learning|neural network|tensorflow|pytorch|keras,data_science
+statistik,statistik|statistika|statistics|statistical,data_science
+analisis data,data analysis|analisis data|data analytics|menganalisis data|analyze data|analyzing data|data analyst,data_science
+big data,big data|hadoop|spark|pyspark|databricks,data_science
+etl,etl|data pipeline|data pipelines|data warehouse|data warehousing|data engineering,data_science
+pandas,pandas|numpy|scikit-learn|sklearn,data_science
+nlp,nlp|natural language processing,data_science
+computer vision,computer vision|image processing,data_science
+ai,artificial intelligence|kecerdasan buatan|ai|generative ai|llm,data_science
+power bi,power bi|powerbi,bi_tools
+tableau,tableau,bi_tools
+looker,looker|looker studio|google data studio|data studio,bi_tools
+metabase,metabase|qlik|superset,bi_tools
+git,git|github|gitlab|bitbucket|version control,tools_dev
+jira,jira|confluence|trello,tools_dev
+postman,postman|swagger,tools_dev
+agile,agile|scrum|kanban|sprint,tools_dev
+sdlc,sdlc|software development life cycle|software development lifecycle,tools_dev
+oop,oop|object oriented|object oriented programming|pemrograman berorientasi objek,tools_dev
+android,android|android studio,mobile
+ios,ios|xcode,mobile
+flutter,flutter,mobile
+react native,react native,mobile
+software testing,software testing|manual testing|test case|test cases|test scenario|test plan|qa engineer|qa tester|quality assurance|uat|user acceptance test|user acceptance testing,testing_qa
+automation testing,automation testing|test automation|automated testing|selenium|cypress|appium|katalon|playwright,testing_qa
+performance testing,performance testing|load testing|jmeter|stress testing,testing_qa
+jaringan komputer,jaringan komputer|computer network|computer networks|networking|tcp/ip|lan|wan|cisco|mikrotik|ccna|routing|switching,jaringan_infra
+it support,it support|helpdesk|it helpdesk|help desk|technical support|it service desk|service desk,jaringan_infra
+hardware,hardware|perangkat keras|troubleshooting hardware|instalasi komputer,jaringan_infra
+windows server,windows server|active directory,jaringan_infra
+virtualisasi,vmware|virtualization|virtualisasi|hyper-v,jaringan_infra
+itil,itil|it service management,jaringan_infra
+cyber security,cyber security|cybersecurity|keamanan siber|information security|keamanan informasi|network security|security operation|soc analyst,keamanan
+penetration testing,penetration testing|pentest|pentesting|vulnerability assessment|ethical hacking,keamanan
+iso 27001,iso 27001|iso/iec 27001,keamanan
+figma,figma,desain
+ui/ux,ui/ux|ui ux|user interface|user experience|ux design|ui design|ux research|wireframe|prototyping,desain
+photoshop,photoshop|adobe photoshop,desain
+illustrator,illustrator|adobe illustrator,desain
+video editing,video editing|adobe premiere|premiere pro|after effects|capcut|final cut,desain
+canva,canva,desain
+coreldraw,coreldraw|corel draw,desain
+autocad,autocad|auto cad,desain
+sketchup,sketchup|sketch up|3ds max|revit,desain
+sap,sap|sap s/4hana|sap fico|sap mm,erp_sistem
+erp,erp|enterprise resource planning|odoo,erp_sistem
+crm,crm|customer relationship management|salesforce|hubspot,erp_sistem
+software akuntansi,accurate online|software accurate|zahir|myob|jurnal.id,erp_sistem
+excel,excel|ms excel|microsoft excel|spreadsheet|vlookup|pivot table,tools_perkantoran
+microsoft office,microsoft office|ms office|ms. office|office 365|microsoft 365|ms word|microsoft word,tools_perkantoran
+powerpoint,powerpoint|power point|ms powerpoint,tools_perkantoran
+google workspace,google sheets|google sheet|google spreadsheet|google docs|google workspace|google form,tools_perkantoran
+digital marketing,digital marketing|pemasaran digital|online marketing,digital_marketing
+seo,seo|search engine optimization,digital_marketing
+sem,sem|google ads|adwords|search engine marketing,digital_marketing
+social media marketing,social media|media sosial|sosial media|instagram|tiktok|social media marketing,digital_marketing
+copywriting,copywriting|copywriter|content writing|content writer|penulisan konten,digital_marketing
+content creation,content creator|content creation|pembuatan konten|konten kreatif,digital_marketing
+google analytics,google analytics|web analytics,digital_marketing
+meta ads,facebook ads|meta ads|instagram ads|performance marketing|paid ads,digital_marketing
+akuntansi,akuntansi|accounting|pembukuan|bookkeeping|jurnal akuntansi,keuangan_akuntansi
+perpajakan,pajak|perpajakan|taxation|tax|brevet|pph|ppn,keuangan_akuntansi
+laporan keuangan,laporan keuangan|financial statement|financial statements|financial report|financial reporting,keuangan_akuntansi
+audit,audit|auditing|internal audit|auditor,keuangan_akuntansi
+budgeting,budgeting|anggaran|penganggaran|forecasting,keuangan_akuntansi
+analisis keuangan,analisis keuangan|financial analysis|financial modeling|financial modelling|valuasi,keuangan_akuntansi
+psak,psak|ifrs|gaap,keuangan_akuntansi
+sales,penjualan|sales|selling|menjual,sales_cs
+negosiasi,negosiasi|negotiation|negotiating,sales_cs
+customer service,customer service|pelayanan pelanggan|layanan pelanggan|customer care|melayani pelanggan|pelayanan prima,sales_cs
+telemarketing,telemarketing|telesales,sales_cs
+b2b,b2b|business to business,sales_cs
+presentasi,presentasi|presentation|presentation skills|public speaking|berbicara di depan umum,sales_cs
+orientasi target,berorientasi target|target oriented|target-oriented|mencapai target|target penjualan|sales target|sales targets,sales_cs
+prospecting,canvassing|prospecting|cold calling|door to door|mencari prospek,sales_cs
+account management,account management|key account|account manager|menjaga hubungan|relationship management,sales_cs
+komunikasi,komunikasi|communication|communication skills|komunikatif|kemampuan komunikasi,soft_skill
+kerja tim,kerja sama tim|teamwork|team player|team work|kerja sama|bekerja sama|kerjasama|kolaborasi|collaboration|collaborative,soft_skill
+problem solving,problem solving|pemecahan masalah|memecahkan masalah|problem solver,soft_skill
+leadership,leadership|kepemimpinan|memimpin tim|team leader|leading team,soft_skill
+berpikir analitis,analytical|analitis|analytical thinking|critical thinking|berpikir kritis|berpikir analitis,soft_skill
+manajemen waktu,time management|manajemen waktu|mengatur waktu,soft_skill
+teliti,detail oriented|detail-oriented|attention to detail|teliti|ketelitian,soft_skill
+adaptif,adaptif|adaptable|adaptability|mudah beradaptasi|fast learner|cepat belajar|quick learner,soft_skill
+interpersonal,interpersonal|interpersonal skills,soft_skill
+kreativitas,kreatif|creative|kreativitas|creativity|inovatif|innovative,soft_skill
+disiplin,disiplin|discipline|disciplined,soft_skill
+integritas,jujur|integritas|integrity|honest|kejujuran,soft_skill
+multitasking,multitasking|multi tasking|multi-tasking,soft_skill
+bawah tekanan,under pressure|bawah tekanan|di bawah tekanan,soft_skill
+bahasa inggris,bahasa inggris|english proficiency|fluent in english|english skill|english skills|english speaking|english communication|english language|toefl|ielts|good english|proficient in english|written and spoken english|spoken english,bahasa
+bahasa mandarin,bahasa mandarin|mandarin|chinese language,bahasa
+bahasa jepang,bahasa jepang|japanese language|jlpt,bahasa
+project management,project management|manajemen proyek|project manager|pmp|project planning,manajemen
+business analysis,business analysis|business analyst|requirement gathering|requirements gathering|business requirement|business requirements|brd,manajemen
+product management,product management|product manager|product owner|product roadmap,manajemen
+mengajar,mengajar|teaching|pengajar|tutor|tentor|guru les,pendidikan
+administrasi,administrasi|administration|pengarsipan|filing|surat menyurat,administrasi
+rekrutmen,rekrutmen|recruitment|talent acquisition|recruiter,sdm
+payroll,payroll|penggajian|bpjs,sdm
+inventory,inventory|inventori|stock opname|persediaan|gudang,logistik
+k3,k3|hse|keselamatan kerja|occupational health|safety,lainnya
+sim a,sim a,syarat_lain
+sim c,sim c,syarat_lain
+kendaraan pribadi,kendaraan pribadi|motor pribadi|memiliki kendaraan|kendaraan sendiri|own vehicle,syarat_lain
+laptop pribadi,laptop pribadi|memiliki laptop|laptop sendiri|own laptop,syarat_lain
+penempatan,bersedia ditempatkan|siap ditempatkan|willing to be placed|willing to relocate|penempatan,syarat_lain
+shift,bersedia shift|sistem shift|shift kerja|work in shifts|shifting,syarat_lain
